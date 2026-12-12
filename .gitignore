@@ -6,3 +6,6 @@ update_all_i18n.py
 build_full_i18n_system.py
 generate_i18n_js.py
 apply_i18n_to_html.py
+*.mp4
+/assets
+*.drp
